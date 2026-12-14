@@ -72,3 +72,7 @@ The campus, characters and schedules are fictional. Procedures draw on [public u
 ## Feedback
 
 Email [tiasnlingye@gmail.com](mailto:tiasnlingye@gmail.com) with bug reports, feature requests or a campus situation you would like to practice. Include your edition, device, browser or Unity version, the steps you took and what you expected to happen. Please remove personal details from screenshots.
+
+## The mixing of language
+
+Due to we have none laguage project,the Chinense is our standard.
