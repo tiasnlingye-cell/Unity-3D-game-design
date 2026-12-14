@@ -1,0 +1,46 @@
+nav{gap:12px;font-size:13px;max-width:98%;flex-wrap:wrap;justify-content:center}
+canvas,canvas:active{cursor:default}
+dialog{max-height:94vh}
+button:disabled{opacity:.6;cursor:default}
+input{font:inherit;padding:11px;border:1px solid #d0dacf;border-radius:10px;min-width:0}
+h4{color:#36594f}
+dialog.login{width:410px;text-align:center;padding:30px}
+.login img{width:132px;margin:auto;display:block}
+.login small{display:block;margin:8px auto}
+.login h2{font-size:26px}
+.login label{display:block;text-align:left;margin:12px 0}
+.login input{display:block;width:100%;margin-top:6px}
+.login form button:only-of-type{width:100%}
+#error,#netState{color:#ad4829;font-size:14px}
+dialog.side{position:fixed;inset:0 auto 0 0;margin:0;width:75vw;height:100dvh;max-height:100dvh;max-width:none;border-radius:0 24px 24px 0;padding:5vh 5vw;animation:slide .18s ease-out}
+@keyframes slide{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+.side h4{margin-top:26px}
+.side::backdrop{background:#162f393b}
+.side form{display:flex;gap:6px;margin:10px 0}
+.side input{flex:1}
+#log{height:27vh;overflow:auto;border-radius:12px;padding:18px;background:#f2f1e9;white-space:pre-line;overflow-wrap:anywhere;line-height:2.1}
+#toast{position:fixed;right:25px;bottom:106px;padding:15px 20px;width:300px;color:white;background:#174a43f7;border-left:5px solid #ffb344;white-space:pre-line;overflow-wrap:anywhere;border-radius:13px;pointer-events:none;max-height:210px;overflow:hidden}
+#toast::first-line{font-weight:700;color:#ffd593}
+.guide{display:flex;align-items:center;gap:14px;padding:12px 16px;margin:15px 0;background:#ffedca;color:#71502c;border-radius:16px;font-size:14px}
+.guide img{width:70px}
+.atlas,.plan{width:min(800px,95vw)}
+.campus-map{isolation:isolate;position:relative;height:min(54vh,475px);min-height:315px;border-radius:14px;background:radial-gradient(#84bca680 1px,transparent 1.5px) 0 0/15px 15px,#c7dfbd;overflow:hidden}
+.campus-map button,.here,.field{position:absolute;transform:translate(-50%,-50%);margin:0}
+.campus-map button{background:#fff8e7;border:2px solid #fff;box-shadow:0 5px 0 #63867988;min-width:22%;line-height:1.25;font-weight:700}
+.campus-map button:hover{background:white}
+.campus-map button.dest{background:#ffdb98}
+.campus-map small{display:block;font-weight:400;font-size:12px;margin-top:3px}
+.here{width:17px;height:17px;border-radius:50%;background:#2074cf;border:3px solid white;box-shadow:0 0 0 6px #3073cf33;pointer-events:none}
+.north{position:absolute;right:20px;top:16px}
+.road{position:absolute;left:44%;width:12%;height:100%;background:#f3e8cc;z-index:-1}
+.road.upper,.road.lower{left:8%;width:84%;height:10%;top:40%}
+.road.lower{top:75%}
+.field{left:76%;top:57%;background:#d98966;color:white;border-radius:18px;padding:3px 6%;outline:1px solid white;outline-offset:-4px}
+.layout{display:grid;grid-template-columns:56% 1fr;gap:20px}
+.layout section{display:flex;flex-direction:column}
+.floor-select{margin-top:auto;text-align:right}
+.room-map{position:relative;aspect-ratio:1;background:repeating-linear-gradient(0deg,#f6efd9 0 23px,#ede3ca 23px 24px);border:6px solid #54776c}
+.room-map i,.room-map span{position:absolute}
+.room-map i{border-radius:2px;min-height:3px;min-width:3px}
+.room-map span{transform:translate(-50%,-50%);background:#fffdfaef;padding:3px 6px;white-space:nowrap;font-size:13px;border-radius:5px}
+@media(max-width:720px){.layout{display:block}.room-map{max-width:320px;margin:0 auto 10px}.campus-map button{padding:6px;font-size:12px}.side{font-size:13px}.side form{flex-wrap:wrap}}

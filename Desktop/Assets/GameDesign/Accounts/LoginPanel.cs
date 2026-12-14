@@ -1,0 +1,82 @@
+using UnityEngine;
+namespace Qinghe
+{
+    public sealed partial class CampusUI
+    {
+        string nickname = "林晨", password = "", status = "";
+        bool online, busy;
+        Roster user;
+        readonly ChatService chat = new ChatService();
+        GUIStyle field;
+
+        void LoginPanel()
+        {
+            float x = width / 2 - 375, y = height / 2 - 290;
+            Card(x, y, 750, 580);
+            Guide(x + 30, y + 23, "我最喜欢吃果冻橙啦！今天想从哪儿开始逛？");
+            Label(x, y + 116, 750, 52, "青禾大学  /  新生手记", 26);
+            GUI.enabled = !busy;
+            if (Btn(x + 124, y + 185, 247, (online ? "" : "● ") + "本地档案")) { online = false; password = status = ""; }
+            if (Btn(x + 380, y + 185, 247, (online ? "● " : "") + "联机账号")) { online = true; status = ""; }
+            if (field == null) field = new GUIStyle(GUI.skin.textField) { font = font, fontSize = 19, alignment = TextAnchor.MiddleLeft };
+            Label(x + 115, y + 250, 100, 46, "昵称");
+            nickname = GUI.TextField(new Rect(x + 215, y + 250, 412, 46), nickname, 12, field);
+            if (online)
+            {
+                Label(x + 115, y + 312, 100, 46, "密码");
+                password = GUI.PasswordField(new Rect(x + 215, y + 312, 412, 46), password, '*', 80, field);
+                if (Btn(x + 124, y + 392, 246, "登录")) SignIn(false);
+                if (Btn(x + 380, y + 392, 247, "注册并登录")) SignIn(true);
+            }
+            else
+            {
+                Label(x, y + 315, 750, 46, "输入昵称创建档案，使用已有昵称继续游戏。", 17);
+                if (Btn(x + 124, y + 392, 503, "进入校园")) SignIn(false);
+            }
+            GUI.enabled = true;
+            Label(x + 55, y + 451, 640, 104, busy ? "连接中…" : online && status == "" ? "联机只同步好友与消息，进度保存在本机。请使用测试昵称和独立测试密码。" : status, 16);
+        }
+        async void SignIn(bool register)
+        {
+            if (busy) return;
+            busy = true;
+            try
+            {
+                var name = nickname.Trim();
+                if (!ProfileStore.Allowed(name)) { status = "昵称限 1–12 个汉字、字母、数字、短横线或下划线。"; return; }
+                Roster result = null;
+                if (online)
+                {
+                    result = await chat.Post(register ? "register" : "login", new Payload { name = name, password = password });
+                    if (this == null) return;
+                    if (!string.IsNullOrEmpty(result.error)) { status = result.error; return; }
+                }
+                session = new Session(LocalSave.Load(name, online));
+                nickname = name; user = result; password = status = peer = draft = invite = "";
+                freeMouse = hideHud = realChat = false;
+                friend = 0;
+                if (!Data.plaza) session.Enter(FloorPlan.Find(Dormitory.Home));
+                Refresh(session.Room == null ? null : CampusPlan.Find("dorm"));
+                Notify(Contacts.All[0].name, Contacts.All[0].greeting);
+            }
+            catch (System.Exception e)
+            {
+                status = online ? "请检查联机服务。" + e.Message : e.Message;
+            }
+            finally { busy = false; }
+        }
+        void SwitchAccount()
+        {
+            if (user != null) _ = Logout(user.token);
+            user = null; status = password = toast = draft = invite = peer = "";
+            session = new Session(null);
+            Refresh(null);
+            Set(Mode.Login);
+        }
+        async System.Threading.Tasks.Task Logout(string token)
+        {
+            try { await chat.Post("logout", new Payload { token = token }); }
+            catch (System.Exception) { /* 断线时服务端会自动清理过期会话。 */ }
+        }
+    }
+}

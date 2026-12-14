@@ -1,0 +1,16 @@
+body.large,body.large dialog,body.large p,body.large button,body.large small{font-size:19px}
+body.contrast dialog,body.contrast button,body.contrast nav,body.contrast header,body.contrast #mission,body.contrast small,body.contrast a,body.contrast .guide{background:#fff;color:#111;border:2px solid black}
+body.contrast button.on{background:black;color:white}
+body.reduced *{animation:none!important;transition:none!important}
+.pick{display:flex;gap:18px;align-items:center;padding:9px;background:#edf2ef;margin:6px}
+.pick input{width:auto}
+.printing{display:none}
+#fps{position:fixed;top:120px;left:24px;color:white;background:#123c}
+@media print{body{overflow:visible!important;height:auto}body>*:not(.printing),dialog[open]{display:none!important}dialog::backdrop{background:none!important}.printing{display:block;white-space:pre-line;overflow-wrap:anywhere}.printing article{break-after:page}}
+@media(max-width:540px){#mission{display:none}}
+dialog.talk{max-height:55vh;overflow:auto}
+dialog button{min-height:38px}
+dialog .back{color:#325250}
+dialog small{color:#325250}
+
+body.contrast dialog h2,body.contrast dialog .back,body.contrast #mission b,body.contrast header strong{color:#111}

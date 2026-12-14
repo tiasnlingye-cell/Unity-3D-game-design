@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9.0</LangVersion>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Desktop/Assets/GameDesign/**/*.cs" />
+    <Reference Include="obj/ref/lib/netstandard2.0/UnityEngine.*Module.dll" />
+  </ItemGroup>
+</Project>
+

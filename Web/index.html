@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="settings/options.css"><link rel="icon" href="ui/orange.svg"><title>青禾大学 · 新生手记 3D</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ui/panels.css">
+<link rel="stylesheet" href="guide/guide.css"><link rel="stylesheet" href="guide/library.css">
+<script>if(innerWidth<=540&&!location.search.includes('desktop'))location.replace(location.protocol==='file:'?'../Mobile/index.html':'/mobile/')</script></head><body>
+<canvas id="view"></canvas>
+<div id="labels"></div>
+<div id="hud">
+<header><strong>青禾大学</strong><span id="where" aria-live="polite"></span><b id="time"></b></header>
+<button id="mission"></button>
+<button id="jump" hidden></button><output id="fps" aria-live="off"></output><div id="dot"></div>
+<div id="tip" role="status"></div>
+<button id="help" aria-label="操作说明">?</button>
+<output id="saveStatus" aria-live="polite"></output>
+<aside id="quickStart" hidden></aside>
+<nav>
+<span><kbd>WASD</kbd> 移动</span><span><kbd>Shift</kbd> 快走</span><span><kbd>鼠标</kbd> 转向</span>
+<span><kbd>H</kbd> 果冻橙子</span><span><kbd>E</kbd> 互动</span><span id="floorKey"><kbd>F</kbd> 换层</span>
+<button id="book"><kbd>Tab</kbd> 手记</button>
+<button id="atlas"><kbd>M</kbd> 地图</button><span><kbd>Esc</kbd> 暂停</span>
+<span><kbd>F1</kbd> 鼠标</span><span><kbd>F3</kbd> 隐藏界面</span>
+</nav>
+</div>
+<section id="toast" role="status" hidden></section>
+<dialog></dialog>
+<script src="vendor/three.min.js"></script>
+<script src="data.js"></script>
+<script src="world.js"></script>
+<script src="campus/routines.js"></script>
+<script src="play.js"></script>
+<script src="maps/maps.js"></script>
+<script src="social/social.js"></script>
+<script src="accounts/login.js"></script>
+<script src="guide/library.js"></script>
+<script src="training/study.js"></script>
+<script src="settings/options.js"></script>
+<script src="guide/assistant.js"></script>
+<script src="input/controls.js"></script>
+</body></html>

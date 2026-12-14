@@ -1,0 +1,16 @@
+dialog.wheel{width:min(650px,96vw);background:#163e42ed;color:#fff;border:1px solid #ffffff50;text-align:center}
+.wheel .back{color:#ffdfa0;position:absolute;right:18px;top:18px}
+.wheel h2{color:#ffda87}
+.orbit{position:relative;width:min(100%,550px);height:clamp(250px,46vh,380px);margin:auto;display:grid;place-items:center;isolation:isolate}
+.orbit:before{content:"";position:absolute;height:77%;aspect-ratio:1;border:2px dashed #ffeda958;border-radius:100%;background:radial-gradient(#fff7d731,transparent 70%);z-index:-1}
+.orbit img{width:30%;max-width:152px}
+.orbit button{position:absolute;background:#fff5d9;color:#25494b;z-index:1;border-radius:24px;padding:10px 14px;font-weight:bold;margin:0}
+.orbit button:hover{background:#ffda85}
+.orbit b{display:inline-block;background:#f6b44e;border-radius:50%;width:25px;line-height:25px}
+.orbit button:nth-of-type(1){top:4%}.orbit button:nth-of-type(2){right:1%}
+.orbit button:nth-of-type(3){bottom:4%}.orbit button:nth-of-type(4){left:1%}
+.orbit i{position:absolute;pointer-events:none;opacity:0;color:#ffd06d;font-size:22px}
+.orbit i:nth-child(odd){color:white;font-size:12px}
+.manual input{width:100%;margin-bottom:10px}
+.manual .guide{white-space:pre-line}
+@media(max-width:480px){.orbit button{font-size:12px;padding:6px}.orbit img{width:26%}.wheel h2{text-align:left}}

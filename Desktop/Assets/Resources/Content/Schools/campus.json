@@ -1,0 +1,555 @@
+{
+  "name": "青禾大学",
+  "sites": [
+    {
+      "id": "east",
+      "name": "一号教学楼",
+      "roof": "b85546",
+      "x": -19,
+      "z": 15,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "office",
+      "name": "行政楼",
+      "roof": "427883",
+      "x": 0,
+      "z": 32,
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "west",
+      "name": "二号教学楼",
+      "roof": "b85546",
+      "x": 19,
+      "z": 15,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "dorm",
+      "name": "学生公寓",
+      "roof": "627e9a",
+      "x": -19,
+      "z": -13,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "library",
+      "name": "图书馆",
+      "roof": "a65647",
+      "x": 19,
+      "z": -13,
+      "hours": [
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "hub",
+      "name": "学生事务大厅",
+      "x": -19,
+      "z": 30,
+      "roof": "428584",
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "health",
+      "name": "校医院",
+      "x": 19,
+      "z": 30,
+      "roof": "427da4",
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "life",
+      "name": "校园生活服务站",
+      "x": -19,
+      "z": 0,
+      "roof": "af7351",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "book",
+      "name": "许老师",
+      "role": "图书馆服务台",
+      "shirt": "4b8878",
+      "smallTalk": "找书先查馆藏地和索书号，再去对应书架。",
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "li",
+      "name": "李老师",
+      "role": "高数任课教师",
+      "shirt": "55858a",
+      "smallTalk": "问平时分？把作业提交记录留好，我上午在这儿。",
+      "hours": [
+        9
+      ]
+    },
+    {
+      "id": "zhou",
+      "name": "周老师",
+      "role": "校园卡窗口",
+      "shirt": "48648d",
+      "smallTalk": "找回挂失的卡了？先别急着刷，带学生证来查一下状态。",
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "chen",
+      "name": "陈老师",
+      "role": "学院教务员",
+      "shirt": "9f655c",
+      "smallTalk": "申请复核之前，先跟任课老师核对一下是哪一项。",
+      "hours": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "wang",
+      "name": "王老师",
+      "role": "辅导员",
+      "shirt": "57816a",
+      "smallTalk": "最近住得怎么样？晚上有事也可以先找公寓一楼的张阿姨。",
+      "hours": [
+        15
+      ]
+    },
+    {
+      "id": "zhang",
+      "name": "张阿姨",
+      "role": "宿管员",
+      "shirt": "b97551",
+      "smallTalk": "我就在这儿，有事敲窗就行。",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "lin",
+      "name": "林学姐",
+      "role": "学生助理",
+      "shirt": "746596",
+      "smallTalk": "高数找一号楼二楼的李老师。要去行政楼的话，出门顺着中间那条路往钟楼走。",
+      "hours": [
+        15,
+        19
+      ]
+    },
+    {
+      "id": "army",
+      "name": "何老师",
+      "role": "军训工作窗口",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "467585",
+      "smallTalk": "这里是军训工作窗口。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "aidDesk",
+      "name": "宋老师",
+      "role": "资助中心",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "88694a",
+      "smallTalk": "这里是资助中心。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "registry",
+      "name": "韩老师",
+      "role": "本科教务处",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "667098",
+      "smallTalk": "这里是本科教务处。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "insurance",
+      "name": "许干事",
+      "role": "医保办",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "467585",
+      "smallTalk": "这里是医保办。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "care",
+      "name": "顾老师",
+      "role": "心理中心预约台",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "88694a",
+      "smallTalk": "这里是心理中心预约台。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "clinic",
+      "name": "林老师",
+      "role": "门诊服务台",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "667098",
+      "smallTalk": "这里是门诊服务台。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "post",
+      "name": "黄师傅",
+      "role": "快递服务点",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "shirt": "467585",
+      "smallTalk": "这里是快递服务点。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "found",
+      "name": "白老师",
+      "role": "失物招领",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "88694a",
+      "smallTalk": "这里是失物招领。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "exam",
+      "name": "罗老师",
+      "role": "考试服务窗口",
+      "hours": [
+        9,
+        15
+      ],
+      "shirt": "667098",
+      "smallTalk": "这里是考试服务窗口。你可以按 H 查查要带的材料。"
+    },
+    {
+      "id": "award",
+      "name": "沈老师",
+      "role": "学院评审组",
+      "hours": [
+        15
+      ],
+      "shirt": "667098",
+      "smallTalk": "这里是学院评审组。你可以按 H 查查要带的材料。"
+    }
+  ],
+  "floors": [
+    {
+      "site": "east",
+      "room": "101 · 公共自习室",
+      "person": null,
+      "level": 1,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "east",
+      "room": "201 · 数学教研室",
+      "person": "li",
+      "level": 2,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "office",
+      "room": "101 · 校园卡中心",
+      "person": "zhou",
+      "level": 1,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "office",
+      "room": "201 · 教务办",
+      "person": "chen",
+      "level": 2,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "office",
+      "room": "301 · 辅导员办公室",
+      "person": "wang",
+      "level": 3,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "dorm",
+      "room": "101 · 宿管值班室",
+      "person": "zhang",
+      "level": 1,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "dorm",
+      "room": "201 · 公共活动室",
+      "person": null,
+      "level": 2,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "dorm",
+      "room": "301 · 我的寝室",
+      "person": null,
+      "level": 3,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "west",
+      "room": "101 · 答疑室",
+      "person": "lin",
+      "level": 1,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "west",
+      "room": "201 · 机房",
+      "person": null,
+      "level": 2,
+      "hours": [
+        15
+      ]
+    },
+    {
+      "site": "library",
+      "room": "101 · 借阅大厅",
+      "person": "book",
+      "level": 1,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "library",
+      "room": "201 · 阅览室",
+      "person": null,
+      "level": 2,
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ]
+    },
+    {
+      "site": "hub",
+      "level": 1,
+      "person": "army",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "101 · 军训工作窗口"
+    },
+    {
+      "site": "hub",
+      "level": 2,
+      "person": "aidDesk",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "201 · 资助中心"
+    },
+    {
+      "site": "hub",
+      "level": 3,
+      "person": "registry",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "301 · 本科教务处"
+    },
+    {
+      "site": "health",
+      "level": 1,
+      "person": "insurance",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "101 · 医保办"
+    },
+    {
+      "site": "health",
+      "level": 2,
+      "person": "care",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "201 · 心理中心预约台"
+    },
+    {
+      "site": "health",
+      "level": 3,
+      "person": "clinic",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "301 · 门诊服务台"
+    },
+    {
+      "site": "life",
+      "level": 1,
+      "person": "post",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "101 · 快递服务点"
+    },
+    {
+      "site": "life",
+      "level": 2,
+      "person": "found",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "201 · 失物招领"
+    },
+    {
+      "site": "west",
+      "level": 3,
+      "person": "exam",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "301 · 考试服务窗口"
+    },
+    {
+      "site": "east",
+      "level": 3,
+      "person": "award",
+      "hours": [
+        9,
+        12,
+        15,
+        19
+      ],
+      "room": "301 · 学院评审组"
+    }
+  ]
+}
