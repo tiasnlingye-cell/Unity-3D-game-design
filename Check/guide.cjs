@@ -14,7 +14,7 @@ const assert=require('node:assert/strict');
   const click=t=>page.locator('dialog button').filter({hasText:t}).first().click();
   const see=t=>page.locator('dialog').filter({hasText:t}).waitFor();
   await page.goto('http://127.0.0.1:'+server.address().port);
-  await click('进入校园');await press('h');
+  await click('离线本地模式');await click('下一步');await click('游戏模式');await press('h');
   assert.equal(await page.locator('.orbit i').count(),28);
   await page.waitForTimeout(265);
   await page.screenshot({path:'Check/obj/wheel.jpg'});

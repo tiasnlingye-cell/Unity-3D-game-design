@@ -20,7 +20,9 @@ Extract the entire package before opening it. The desktop package requires Unity
 
 ## Your first campus visit
 
-1. Select **本地档案** (local profile), enter a nickname and click **进入校园** (enter campus). You start in dorm room 301.
+Choose **游客访问** (guest) to try the game without saving, **离线本地模式** (offline local) to keep progress by nickname, or **账号登录** (account login) for optional friend chat. Then choose **档案模式** (archive) to browse the handbook and procedure cards, or **游戏模式** (game) to enter the 3D campus. You can return from the archive to the mode selector.
+
+1. Choose **离线本地模式** (offline local), enter a nickname and click **下一步** (next). Choose **游戏模式** (game) to enter the 3D campus. You start in dorm room 301.
 2. Press **H** to meet **果冻橙子** (Jelly Orange), the little cloud with an orange leaf. Press **1** to see the next step for **差了四分** (Four Points Short).
 3. Open the map with **M** and choose **一号教学楼** (Teaching Building 1). At the door, press **E**, choose **2F** and enter **201**.
 4. Walk to **李老师** (Teacher Li) and press **E**. Try explaining which assignments you submitted. If the teacher is away, use **T** when prompted to jump to the next available time.
@@ -55,7 +57,7 @@ If the pointer stays free, click the game view. Switch to English keyboard input
 ## Saves and optional chat
 
 - **Solo play** saves progress locally by nickname. In the Web edition use **Tab → 设置与存档 → 导出 JSON** to export progress before changing browsers, switching from a local file to the server or clearing site data. Use **导入 JSON** to import it.
-- **交谈** is scripted character dialogue. **好友聊天** is messaging between real players. To test it, use Node.js 24 and run `node Server/server.cjs` from the Web package root, or run `Start-Local-Server.cmd` on Windows. Open [the local game](http://127.0.0.1:17326/), choose **联机账号**, then register two test accounts in separate browser profiles. Add a friend and accept the invitation.
+- **交谈** is scripted character dialogue. **好友聊天** is messaging between real players. To test it, use Node.js 24 and run `node Server/server.cjs` from the Web package root, or run `Start-Local-Server.cmd` on Windows. Open [the local game](http://127.0.0.1:17326/), choose **账号登录**, then register two test accounts in separate browser profiles. Add a friend and accept the invitation.
 - The server listens on the local computer by default. It stores messages in readable form in `Accounts/Server/campus.sqlite`. Use a unique test password and keep personal information out of chat. Game progress stays on the device. See the [Web guide](Web/README.md) for details.
 
 ## Project and testing

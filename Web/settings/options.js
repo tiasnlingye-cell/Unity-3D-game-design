@@ -29,6 +29,7 @@ function restoreProfile(next){
 function settings(){
   popup('设置与存档','只处理当前档案。网页与直接打开的文件不共享存档。');
   btn('导出 JSON',()=>download('青禾进度.json',validateSave(data)));
+  if(storageKey){
   const file=element(panel,'input');file.type='file';file.accept='.json';file.hidden=true;
   btn('导入 JSON',()=>file.click());
   file.onchange=async()=>{
@@ -40,6 +41,7 @@ function settings(){
   };
   btn('恢复上次备份',()=>{try{const b=validateSave(JSON.parse(readLocal(storageKey+'.backup')));if(confirm('恢复上次备份？'))restoreProfile(b)}catch{alert('没有可用备份')}});
   btn('清空当前档案',()=>{if(confirm('将重置本角色两种模式的学习进度。')&&confirm('确定备份并清空？'))restoreProfile(fresh())});
+  }else element(panel,'small','游客进度仅限本次体验，可以手动导出。');
   heading('画面与操作');
   for(const [i,n] of ['低','中','高'].entries())btn(n+'画质',()=>{prefs.quality=i;slow=0;applyOptions();settings()},i===prefs.quality?'on':'');
   for(const [k,n] of Object.entries({auto:'自动降级',fps:'FPS',contrast:'高对比',big:'大字号',mute:'静音',reduce:'减少动态'}))

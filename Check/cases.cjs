@@ -12,7 +12,7 @@ const assert=require('node:assert/strict');
   const press=k=>p.keyboard.press(k);
   await p.goto(pathToFileURL(require('path').resolve('Web/index.html')).href);
   await p.evaluate(()=>localStorage.setItem('student-林晨',JSON.stringify({steps:[1,1,0],selected:1,hour:9})));
-  await click('进入校园');
+  await click('离线本地模式');await click('下一步');await click('游戏模式');
   assert.deepEqual(await p.evaluate(()=>data.steps.slice(0,4)),[1,1,0,0]);
   await press('Tab');await click('睡到明早');
   assert.equal(await p.evaluate(()=>data.day),1);
@@ -45,7 +45,7 @@ const assert=require('node:assert/strict');
     assert.equal(await p.evaluate(()=>!!target(data.selected)),false);
     console.log('PASS',q.title);
   }
-  await p.reload();await click('进入校园');
+  await p.reload();await click('离线本地模式');await click('下一步');await click('游戏模式');
   assert(await p.evaluate(()=>stories.slice(3).every((q,i)=>!target(i+3))));
   assert.deepEqual(errors,[]);
  }finally{await browser.close()}

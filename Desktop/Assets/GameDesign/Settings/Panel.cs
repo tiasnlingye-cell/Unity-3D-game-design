@@ -72,7 +72,7 @@ namespace Qinghe
                 shortcuts[binding] = key; binding = -1; feedback = "已更新按键";
             }
             int n = 0;
-            foreach (var a in new[] { "导出", "导入", "恢复", "重置", "统计" }) if (Btn(x + 168 * n++, y, 160, a))
+            foreach (var a in guest ? new[] { "导出", "统计" } : new[] { "导出", "导入", "恢复", "重置", "统计" }) if (Btn(x + 168 * n++, y, 160, a))
                 {
                     if (a == "导出" || a == "统计") Transfer(a);
                     else { pending = a; confirmStep = 1; }

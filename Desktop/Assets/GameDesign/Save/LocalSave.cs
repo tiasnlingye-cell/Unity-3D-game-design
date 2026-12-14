@@ -13,6 +13,7 @@ namespace Qinghe
             public Progress progress;
         }
         public static string Error { get; private set; }
+        public static void Guest() { store = null; active = Error = null; }
         public static Progress Load(string name, bool online)
         {
             if (!ProfileStore.Allowed(name)) throw new System.ArgumentException("请输入 1 至 12 个汉字、字母、数字、下划线或短横线。");
@@ -33,6 +34,7 @@ namespace Qinghe
         }
         public static void Write(Progress data)
         {
+            if (store == null) return;
             try { store.Write(active, JsonUtility.ToJson(new Profile { name = active, progress = data }, true)); Error = null; }
             catch (System.Exception e) { Error = "存档写入失败：" + e.Message; }
         }

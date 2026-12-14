@@ -28,6 +28,12 @@ namespace Qinghe
             if (questions.Length == 0) return;
             question = 0; answered = false; Study("小测");
         }
+        static string CardBody(int i)
+        {
+            var q = Stories.All[i]; var tips = Handbook.All[i].tips;
+            return q.title + " · 约 " + tips.Length * 3 + " 分钟\n材料　" + string.Join("、", q.materials) + "\n节点　" + q.deadline + "\n" +
+            string.Join("\n", tips.Select(t => t.location + " · " + Schedule.Times(t.hours) + "\n" + t.action)) + "\n提醒　" + (q.practice?.Length > 2 ? q.practice[2] : q.steps[0].pause) + "\n" + q.end + "\n游戏改编，以本校当年通知为准。";
+        }
         void StudyPanel()
         {
             float x = width / 2 - 420, y = height / 2 - 325;
@@ -64,9 +70,7 @@ namespace Qinghe
             }
             else if (studyTitle == "办事卡")
             {
-                var tips = Handbook.All[i].tips;
-                string body = q.title + " · 约 " + tips.Length * 3 + " 分钟\n材料　" + string.Join("、", q.materials) + "\n节点　" + q.deadline + "\n" +
-                string.Join("\n", tips.Select(t => t.location + " · " + Schedule.Times(t.hours) + "\n" + t.action)) + "\n提醒　" + (q.practice?.Length > 2 ? q.practice[2] : q.steps[0].pause) + "\n" + q.end + "\n游戏改编，以本校当年通知为准。";
+                string body = CardBody(i);
                 entriesScroll = GUI.BeginScrollView(new Rect(x, y, 840, 345), entriesScroll, new Rect(0, 0, 800, 480));
                 Label(0, 0, 800, 470, body, 18); GUI.EndScrollView();
                 if (Btn(x, y + 358, 200, Data.saved.Contains(q.id) ? "取消收藏" : "收藏")) Favorite(q.id);

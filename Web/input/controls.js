@@ -35,7 +35,7 @@ window.onkeydown=e=>{
   if(!panel.open&&code==='Tab')e.preventDefault();
   if(['F1','F3','Escape'].includes(code))e.preventDefault();
   if(e.repeat)return;
-  if(panel.classList.contains('login'))return;
+  if(panel.classList.contains('login')){if(code==='Escape'&&panel.classList.contains('archive'))modeMenu();return;}
   if(code==='Escape'){
     if(performance.now()-escapeAt<150)return;
     return panel.open?closePanel():pauseMenu();

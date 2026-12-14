@@ -27,7 +27,7 @@ namespace Qinghe
         {
             float w = width * .75f;
             Card(0, 0, w, height);
-            Label(30, 34, w - 320, 55, "青禾大学    /    已暂停    ·    " + nickname + (user == null ? "    本地档案" : "    联机账号"), 22);
+            Label(30, 34, w - 320, 55, "青禾大学    /    已暂停    ·    " + (guest ? "游客访问" : nickname + (user == null ? "    本地档案" : "    联机账号")), 22);
             if (Btn(w - 236, 36, 196, "继续游戏  Esc")) { Set(Mode.Walk); return; }
             if (Btn(42, 116, 146, "交谈")) realChat = false;
             if (Btn(200, 116, 146, "好友聊天")) realChat = true;
@@ -52,7 +52,7 @@ namespace Qinghe
             else if (user == null)
             {
                 Label(44, 244, w - 88, 66, "真人好友需要联机账号。");
-                if (Btn(44, 352, 245, "联机登录")) { online = true; SwitchAccount(); }
+                if (Btn(44, 352, 245, "联机登录")) { online = true; SwitchAccount(true); }
             }
             else RealChat(w);
         }

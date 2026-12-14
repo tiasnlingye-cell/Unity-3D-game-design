@@ -244,7 +244,7 @@ namespace Qinghe
                 Card(mid - 580, height - 62, 1160, 44);
                 Label(mid - 580, height - 62, 1160, 44, "WASD 移动    Shift 快走    Esc 暂停   " + string.Join("   ", System.Array.ConvertAll(defaults, k => Binding(k) + " " + actions[System.Array.IndexOf(defaults, k)])), 16);
                 if (prompt != null) { Card(mid - 140, height - 122, 280, 44); Label(mid - 140, height - 122, 280, 44, prompt); }
-                Label(width - 224, 18, 210, 38, LocalSave.Error ?? ("✓ 已保存 " + (showFps ? fps + " FPS" : "")), 16); return;
+                Label(width - 224, 18, 210, 38, guest ? "游客 · 不保存进度" : LocalSave.Error ?? ("✓ 已保存 " + (showFps ? fps + " FPS" : "")), 16); return;
             }
             float top = height / 2 - 260;
             Card(mid - 425, top, 850, 590);

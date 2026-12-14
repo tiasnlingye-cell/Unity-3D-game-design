@@ -69,7 +69,7 @@ function pauseMenu(tab=activeTab){
   popup('青禾大学　/　已暂停','','side');
   panel.querySelector('.back').textContent='继续游戏　Esc';
   const identity=document.createElement('p');
-  identity.textContent=account+'　·　'+(user?'联机账号 · 仅共享好友与聊天，进度独立':'本地档案');
+  identity.textContent=account+'　·　'+(user?'联机账号 · 仅共享好友与聊天，进度独立':storageKey?'本地档案':'游客访问');
   panel.append(identity);
   btn('交谈',()=>pauseMenu('talk'),tab==='talk'?'on':'');
   btn('好友聊天',()=>pauseMenu('friends'),tab==='friends'?'on':'');
