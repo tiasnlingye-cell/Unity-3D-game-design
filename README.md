@@ -75,4 +75,4 @@ Email [tiasnlingye@gmail.com](mailto:tiasnlingye@gmail.com) with bug reports, fe
 
 ## The mixing of language
 
-Due to we have none laguage project,the Chinense is our standard.
+Due to we have none laguage project,the Chinese is our standard.
